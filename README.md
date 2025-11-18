@@ -5,7 +5,7 @@ Nikola Tesla using [LangChain](https://python.langchain.com/) and
 Google's Gemini models. You can ask about his inventions, ideas, and
 legacy, and the assistant will reply in Tesla's voice.
 
-![NikolaTesla image] (images/nikola.jpg)
+![NikolaTesla image](https://github.com/OmarHafez1/Nikola_Tesla_Back_To_Life/blob/main/images/nikola.jpg)
 
 ## Requirements
 
